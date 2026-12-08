@@ -9,7 +9,7 @@ license=('GPL-2.0-or-later')
 depends=('python' 'python-gobject' 'gtk4' 'libadwaita' 'glib2' 'wl-clipboard')
 optdepends=('localsearch: clearing the search index')
 source=("https://github.com/Gunther-Schulz/clear-history/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('404b8de697cea6fb14a74b18d3d138e5c866be3ed3539462451545f677257d0a')
 
 check() {
   cd "$srcdir/clear-history-${pkgver}"

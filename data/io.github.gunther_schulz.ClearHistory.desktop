@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Clear History
+Comment=Clear recent files, thumbnails, clipboard, notifications, trash and chat logs
+Exec=clear-history
+Icon=io.github.gunther_schulz.ClearHistory
+Terminal=false
+Categories=GNOME;GTK;Utility;
+Keywords=privacy;recent;history;thumbnails;clipboard;notifications;trash;cache;
+StartupNotify=true

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Launcher: the package lives beside this script in a checkout, or in /usr/lib/clear-history when installed.
+here=$(dirname "$(readlink -f "$0")")
+if [ -d "$here/clear_history" ]; then lib=$here; else lib=/usr/lib/clear-history; fi
+exec env PYTHONPATH="$lib${PYTHONPATH:+:$PYTHONPATH}" python3 -m clear_history "$@"
